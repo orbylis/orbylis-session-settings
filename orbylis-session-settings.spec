@@ -1,11 +1,11 @@
 
 %global debug_package %{nil}
-Name:           oculus-session-settings
+Name:           orbylis-session-settings
 Version:        27.0
 Release:        %autorelease -b 14
-Summary:        Login session of Oculus Desktop
+Summary:        Login session of Orbylis Desktop
 License:        GPL-2.0-or-later
-URL:            https://github.com/oculus-desktop/oculus-session-settings
+URL:            https://github.com/orbylis/orbylis-session-settings
 # This spec lives in the source repository; the archive is "git archive" of the released commit
 Source0:        %{name}-%{version}.tar.gz
 
@@ -29,11 +29,11 @@ Requires:       xorg-x11-server-Xwayland
 Requires:       gnome-settings-daemon
 
 %description
-The Oculus Desktop session: what the login screen starts, and the session's
+The Orbylis Desktop session: what the login screen starts, and the session's
 default apps and settings.
 
 It originated at elementary OS (https://github.com/elementary/session-settings)
-and is now maintained by Oculus Desktop.
+and is now maintained by Orbylis Desktop.
 
 %prep
 %autosetup
@@ -53,10 +53,10 @@ xvfb-run -a -s '-screen 0 1280x800x24' dbus-run-session -- meson test -C %{_vpat
 
 %files
 %license LICENSE
-%config(noreplace) %{_sysconfdir}/xdg/autostart/oculus-web-defaults.desktop
+%config(noreplace) %{_sysconfdir}/xdg/autostart/orbylis-web-defaults.desktop
 %{_bindir}/pantheon-wayland-session
 %{_userunitdir}/gnome-session@pantheon-wayland.target.d/
-%{_libexecdir}/oculus-web-defaults
+%{_libexecdir}/orbylis-web-defaults
 %{_datadir}/applications/pantheon-intentapps.list
 %{_datadir}/applications/pantheon-mimeapps.list
 %{_datadir}/gnome-session/

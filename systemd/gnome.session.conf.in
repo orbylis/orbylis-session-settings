@@ -1,4 +1,4 @@
 [Unit]
 @wants_required_components@
 
-Requires=com.oculusdesktop.gala.service
+Requires=org.orbylis.gala.service
