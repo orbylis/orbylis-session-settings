@@ -1,8 +1,0 @@
-[Desktop Entry]
-Type=Application
-Name=Orbylis Web defaults
-Comment=Keeps GNOME Web choices for Orbylis Web
-Exec=@libexecdir@/orbylis-web-defaults
-NoDisplay=true
-OnlyShowIn=Pantheon;
-X-GNOME-Autostart-Phase=Initialization

@@ -35,3 +35,10 @@ session_config = configure_file(
     },
     install_dir: systemd_userunitdir / 'gnome-session@pantheon-wayland.target.d',
 )
+
+configure_file(
+    input: 'org.orbylis.web-defaults.service.in',
+    output: 'org.orbylis.web-defaults.service',
+    configuration: {'libexecdir': join_paths(prefix, get_option('libexecdir'))},
+    install_dir: systemd_userunitdir,
+)

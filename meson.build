@@ -36,6 +36,7 @@ desktop_components = [
     'org.orbylis.bluetooth',
     'org.orbylis.desktop.agent-polkit',
     'org.orbylis.settings-daemon',
+    'org.orbylis.web-defaults',
     'orca',
     'user-dirs-update-gtk'
 ]

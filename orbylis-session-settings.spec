@@ -53,9 +53,9 @@ xvfb-run -a -s '-screen 0 1280x800x24' dbus-run-session -- meson test -C %{_vpat
 
 %files
 %license LICENSE
-%config(noreplace) %{_sysconfdir}/xdg/autostart/orbylis-web-defaults.desktop
 %{_bindir}/pantheon-wayland-session
 %{_userunitdir}/gnome-session@pantheon-wayland.target.d/
+%{_userunitdir}/org.orbylis.web-defaults.service
 %{_libexecdir}/orbylis-web-defaults
 %{_datadir}/applications/pantheon-intentapps.list
 %{_datadir}/applications/pantheon-mimeapps.list

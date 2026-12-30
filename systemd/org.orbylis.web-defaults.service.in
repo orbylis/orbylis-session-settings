@@ -1,0 +1,9 @@
+[Unit]
+# Keeps a choice of GNOME Web for Orbylis Web, before anything in the session opens a link
+Description=Orbylis Web defaults
+PartOf=graphical-session.target
+Before=graphical-session.target
+
+[Service]
+Type=oneshot
+ExecStart=@libexecdir@/orbylis-web-defaults
